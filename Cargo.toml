@@ -1,0 +1,16 @@
+[package]
+name = "pixelcircuit"
+version = "0.1.0"
+edition = "2021"
+description = "Native cross-platform educational electronics simulator in Rust and SDL2"
+license = "Apache-2.0"
+
+[dependencies]
+sdl2 = { version = "0.37", features = ["ttf"] }
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+opt-level = 3
+lto = "thin"
